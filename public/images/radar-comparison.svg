@@ -1,0 +1,28 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#111111"/>
+  <rect x="32" y="32" width="736" height="536" rx="24" fill="#050505" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <text x="64" y="88" fill="#FF5C1A" font-family="Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="2">PROSCOUT AI · PLAYER RADAR</text>
+  <text x="64" y="122" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" font-weight="700">Prospect Index #402</text>
+  <!-- Radar Grid -->
+  <g transform="translate(260, 340)">
+    <polygon points="0,-150 142,-46 88,121 -88,121 -142,-46" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" fill="none"/>
+    <polygon points="0,-100 95,-31 59,81 -59,81 -95,-31" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" fill="none"/>
+    <polygon points="0,-50 47,-15 29,40 -29,40 -47,-15" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" fill="none"/>
+    <polygon points="0,-132 128,-40 74,104 -65,92 -118,-36" fill="rgba(255,92,26,0.28)" stroke="#FF5C1A" stroke-width="3"/>
+    <circle cx="0" cy="-132" r="5" fill="#FF5C1A"/>
+    <circle cx="128" cy="-40" r="5" fill="#FF5C1A"/>
+    <circle cx="74" cy="104" r="5" fill="#FF5C1A"/>
+    <circle cx="-65" cy="92" r="5" fill="#FF5C1A"/>
+    <circle cx="-118" cy="-36" r="5" fill="#FF5C1A"/>
+  </g>
+  <!-- Right Metric Cards -->
+  <rect x="460" y="170" width="272" height="84" rx="16" fill="#18181B" stroke="rgba(255,255,255,0.1)"/>
+  <text x="484" y="204" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="13" font-weight="600">AI FIT SCORE</text>
+  <text x="484" y="238" fill="#FF5C1A" font-family="Inter, sans-serif" font-size="26" font-weight="800">94.6 / 100</text>
+  <rect x="460" y="274" width="272" height="84" rx="16" fill="#18181B" stroke="rgba(255,255,255,0.1)"/>
+  <text x="484" y="308" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="13" font-weight="600">DECISION SPEED</text>
+  <text x="484" y="340" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="22" font-weight="800">+18.4% Top Tier</text>
+  <rect x="460" y="378" width="272" height="84" rx="16" fill="#18181B" stroke="rgba(255,255,255,0.1)"/>
+  <text x="484" y="412" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="13" font-weight="600">CONSISTENCY</text>
+  <text x="484" y="444" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="22" font-weight="800">92.1% Verified</text>
+</svg>
